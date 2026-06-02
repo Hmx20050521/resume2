@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>胡梦翔 | HR × AI 求职主页</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">胡梦翔</a>
+      <nav class="site-nav">
+        <a href="#hero">首页</a>
+        <a href="#resume">简历</a>
+        <a href="#self">自我评价</a>
+        <a href="#hobbies">爱好特长</a>
+        <a href="#job">求职意向</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== Hero 区域 ====== -->
+    <section id="hero" class="hero-section">
+      <canvas id="heroCanvas" class="hero-canvas"></canvas>
+      <div class="hero-content container">
+        <p class="eyebrow">HR × AI × 管理学</p>
+        <h1>胡梦翔</h1>
+        <p class="hero-copy">应届本科 · 燕山大学工商管理 · 专注招聘与组织管理的AI融合应用</p>
+        <div class="hero-actions">
+          <a href="#resume" class="btn btn-primary">查看简历</a>
+          <a href="#contact" class="btn btn-secondary">立即联系</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 轮盘导航简历区 ====== -->
+    <section id="resume" class="resume-section">
+      <div class="resume-layout">
+        <!-- 左侧内容面板 -->
+        <div class="content-panel" id="contentPanel">
+          <!-- 页码导航 -->
+          <div class="page-nav" id="pageNav">
+            <button class="page-nav-btn active" data-index="0">01</button>
+            <button class="page-nav-btn" data-index="1">02</button>
+            <button class="page-nav-btn" data-index="2">03</button>
+            <button class="page-nav-btn" data-index="3">04</button>
+            <button class="page-nav-btn" data-index="4">05</button>
+            <button class="page-nav-btn" data-index="5">06</button>
+            <button class="page-nav-btn" data-index="6">07</button>
+          </div>
+
+          <!-- 个人信息 -->
+          <div id="panel-about" class="content-section active">
+            <span class="section-tag">基本信息</span>
+            <h2>个人信息</h2>
+            <div class="info-grid">
+              <div class="info-item"><span class="label">年龄</span><span class="value">20岁</span></div>
+              <div class="info-item"><span class="label">民族</span><span class="value">汉族</span></div>
+              <div class="info-item"><span class="label">籍贯</span><span class="value">河北省邯郸市</span></div>
+              <div class="info-item"><span class="label">政治面貌</span><span class="value">共青团员</span></div>
+              <div class="info-item"><span class="label">普通话水平</span><span class="value">二级甲等</span></div>
+              <div class="info-item"><span class="label">英语水平</span><span class="value">英语四级（CET-4）</span></div>
+              <div class="info-item"><span class="label">联系电话</span><span class="value">13013202450</span></div>
+              <div class="info-item"><span class="label">联系邮箱</span><span class="value">180221645@qq.com</span></div>
+            </div>
+          </div>
+
+          <!-- 教育背景 -->
+          <div id="panel-education" class="content-section">
+            <span class="section-tag">学术背景</span>
+            <h2>教育背景</h2>
+            <div class="education-item">
+              <h3>燕山大学</h3>
+              <p class="major">工商管理学 本科</p>
+              <p class="duration">2023.09 — 至今</p>
+              <div class="courses">
+                <h4>主修课程</h4>
+                <div class="course-tags">
+                  <span>人力资源管理</span><span>薪酬与绩效</span><span>组织行为学</span>
+                  <span>管理学</span><span>会计学</span><span>战略管理</span>
+                  <span>营销原理</span><span>生产运作管理</span><span>Python程序设计Ⅱ</span>
+                  <span>运筹学</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 工作经历 -->
+          <div id="panel-work" class="content-section">
+            <span class="section-tag">实习实践</span>
+            <h2>工作经历</h2>
+            <div class="work-list">
+              <article class="work-item">
+                <div class="work-header">
+                  <h3>北京创业酵母管理咨询有限公司</h3>
+                  <p class="meta">人力资源实习生（HRBP方向） | 2025.06 — 2025.08</p>
+                </div>
+                <div class="work-tasks">
+                  <button class="task-btn active" data-task="recruit-funnel">招聘漏斗管理</button>
+                  <button class="task-btn" data-task="recruit-resources">招聘资源测算与调整</button>
+                  <button class="task-btn" data-task="interview">参与面试并反馈</button>
+                  <button class="task-btn" data-task="phone-script">创建电联话术SOP</button>
+                </div>
+                <div class="task-detail" id="task-recruit-funnel">
+                  <p><strong>招聘漏斗管理</strong>：负责业务TO B大客户销售部门社招全流程推进。执行"简历开源—电话初筛—面试安排—后续跟进"闭环，日均查看简历<span class="hl-num">900+</span>，通过精准的人才画像匹配，将初筛推荐通过率维持在<span class="hl-num">80%</span>以上，累计推动<span class="hl-num">70+</span>场面试与<span class="hl-num">8</span>个offer落地。</p>
+                </div>
+                <div class="task-detail" id="task-recruit-resources" style="display:none;">
+                  <p><strong>招聘资源的测算与调整</strong>：实时监测全国<span class="hl-num">8</span>个业务区招聘信息的动态变化，对接<span class="hl-num">17</span>位业务主管与BP，调整招聘全流程信息，监测核心指标（人员满编率、各轮次通过率），动态调整招聘资源分配与面试官候选人排班。</p>
+                </div>
+                <div class="task-detail" id="task-interview" style="display:none;">
+                  <p><strong>参与面试并反馈</strong>：与业务主管、BP共同参与面试，记录候选人面试过程表现，并在面试结束后反馈候选人的业务成绩与人文底色，助力面试结果决策。</p>
+                </div>
+                <div class="task-detail" id="task-phone-script" style="display:none;">
+                  <p><strong>创建电联话术SOP</strong>：通过复盘以往的招聘资料包与岗位沟通话术，编撰了统一的综合电话沟通模板，提高了电话初筛的效率与话术专业性，模板至今仍为实习生伙伴使用，实现了实习生培养周期的缩短。</p>
+                </div>
+
+                <!-- 业务产出 -->
+                <div class="biz-output">
+                  <h4>实习期核心业务产出</h4>
+                  <div class="biz-stats">
+                    <div class="biz-stat">
+                      <span class="biz-num" data-target="900">0</span>
+                      <span class="biz-label">日均查看简历</span>
+                    </div>
+                    <div class="biz-stat">
+                      <span class="biz-num" data-target="80">0</span>
+                      <span class="biz-label">初筛推荐通过率</span>
+                    </div>
+                    <div class="biz-stat">
+                      <span class="biz-num" data-target="70">0</span>
+                      <span class="biz-label">推动面试场次</span>
+                    </div>
+                    <div class="biz-stat">
+                      <span class="biz-num" data-target="8">0</span>
+                      <span class="biz-label">落地 Offer</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+              <article class="work-item">
+                <div class="work-header">
+                  <h3>燕山大学诚信小站</h3>
+                  <p class="meta">站员（运营岗） | 2024.09 — 至今</p>
+                </div>
+                <p class="work-description">负责校内无人学习用品零售点的日常运营、营收记录以及货物补充，负责站点月流水达3600元+。</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- AI能力 -->
+          <div id="panel-ai" class="content-section">
+            <span class="section-tag">智能工具</span>
+            <h2>AI 能力</h2>
+            <div class="ai-grid">
+              <article class="ai-card">
+                <h3>主流AI模型与平台</h3>
+                <p>熟练使用世界主流AI模型与平台，如：ChatGPT、Deepseek、Kimi等，能够根据不同场景选择最优模型完成工作任务。</p>
+              </article>
+              <article class="ai-card">
+                <h3>AI Agent 工作流</h3>
+                <p>熟练使用AI Agent，如 OpenClaw、Hermes 以及各AI平台内置Agent来赋能工作流程，实现自动化信息处理与任务编排。</p>
+              </article>
+              <article class="ai-card">
+                <h3>Vibecoding AI 编程</h3>
+                <p>具备 Vibecoding AI 编程能力，能够通过自然语言与AI协作完成网页开发与功能实现（本网页即由AI编程制作）。</p>
+              </article>
+              <article class="ai-card">
+                <h3>AIGC 创作能力</h3>
+                <p>掌握 AIGC 创作能力（图片、视频、文案），能够利用AI工具高效产出多模态创意内容，并有实际产出作品。</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- 专业技能 -->
+          <div id="panel-skills" class="content-section">
+            <span class="section-tag">能力图谱</span>
+            <h2>专业技能</h2>
+            <div class="skills-grid">
+              <div class="skill-category">
+                <h3>HR 专业工具</h3>
+                <div class="skill-list">
+                  <span>BOSS直聘</span><span>智联招聘</span><span>58job</span><span>前程无忧</span>
+                </div>
+              </div>
+              <div class="skill-category">
+                <h3>数据分析 & 建模</h3>
+                <div class="skill-list">
+                  <span>SPSS 数据分析</span><span>Blender 3D建模</span>
+                </div>
+              </div>
+              <div class="skill-category">
+                <h3>编程 & 创意</h3>
+                <div class="skill-list">
+                  <span>Python 编程基础</span><span>Pr 视频剪辑</span><span>剪映 视频剪辑</span>
+                </div>
+              </div>
+              <div class="skill-category">
+                <h3>AI 技能</h3>
+                <div class="skill-list">
+                  <span>AI Agent</span><span>AIGC（AI内容创作）</span><span>Vibecoding（AI编程）</span><span>大模型应用（ChatGPT、Deepseek等）</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 社团工作 -->
+          <div id="panel-society" class="content-section">
+            <span class="section-tag">校园实践</span>
+            <h2>社团工作</h2>
+            <div class="society-list">
+              <article class="society-item">
+                <h3>燕山大学科学技术协会</h3>
+                <p class="role">负责人、部员 | 2023.09 — 2025.06</p>
+                <div class="society-tasks">
+                  <button class="task-btn active" data-task="society-plan">策划能力</button>
+                  <button class="task-btn" data-task="society-work">工作能力</button>
+                </div>
+                <div class="task-detail" id="task-society-plan">
+                  <p><strong>策划能力</strong>：作为主办方，与其他部门合作，策划并成功组织举办了"科普大冲关"、"燕大科普进校园"等校园科普活动，累计参与人数1000+。</p>
+                </div>
+                <div class="task-detail" id="task-society-work" style="display:none;">
+                  <p><strong>工作能力</strong>：协办中国大学生"挑战杯"、大学生创业创新大赛的校内比赛，确保比赛顺利进行，获得参赛选手与评委的一致认可。</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- 获奖情况 -->
+          <div id="panel-awards" class="content-section">
+            <span class="section-tag">荣誉奖项</span>
+            <h2>获奖情况</h2>
+            <ul class="awards-list">
+              <li>
+                <span class="award-year">2025</span>
+                <span class="award-name">东方财富杯金融挑战赛 国家级三等奖</span>
+              </li>
+              <li>
+                <span class="award-year">2024</span>
+                <span class="award-name">第十八届 iCAN 大学生创业创新大赛 优秀校级立项</span>
+              </li>
+              <li>
+                <span class="award-year">2024-2025</span>
+                <span class="award-name">秦皇岛马拉松优秀志愿者</span>
+              </li>
+              <li>
+                <span class="award-year">2024-2025</span>
+                <span class="award-name">合唱比赛校级一等奖</span>
+              </li>
+              <li>
+                <span class="award-year">2024-2025</span>
+                <span class="award-name">共青团团日活动校级二等奖、一二九长跑活动第七名、花样跳绳比赛男子组第二/三名</span>
+              </li>
+              <li>
+                <span class="award-year">2023-2025</span>
+                <span class="award-name">燕山大学校科学技术协会 优秀部员、优秀下一级负责人</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 自我评价 ====== -->
+    <section id="self" class="section self-section container">
+      <span class="section-tag">About Me</span>
+      <h2>自我评价</h2>
+      <div class="self-eval">
+        <div class="self-eval-intro">
+          <p>我是一个<strong>敢于出圈</strong>的人，主要体现在工作能力与知识积累层面。</p>
+        </div>
+        <div class="self-eval-block">
+          <h3>工作能力</h3>
+          <p>在管理咨询公司做BP实习生，<span class="hl-num">2个月</span>时间以首次实习的身份在同期<span class="hl-num">8人</span>中业绩取得<span class="hl-num">第二</span>的成绩。不光专注于执行，还敢于改进——独自创立了一套电话筛选候选人的SOP，这套流程至今为公司培养实习生使用，缩短了实习生的培养周期与成本，提高了效率。</p>
+        </div>
+        <div class="self-eval-block">
+          <h3>知识积累</h3>
+          <p>通过互联网与专业书籍学习了许多管理学与人力资源领域的知识，看过如《组织的力量》《领导梯队》《关键对话》等与人力资源紧密结合的书籍，在新媒体平台上学习了关于管理学的知识，对管理制度设计有自己的理解。</p>
+        </div>
+        <div class="self-eval-block">
+          <h3>AI 探索</h3>
+          <p>面对AI浪潮，熟练使用各大AI软件与AI Agent，将平时喜欢学习管理学与人力资源知识的爱好与时代结合，深度探索AI在人力资源<strong>选人、育人、用人、培养人</strong>和优化人力业务的应用，设计出了一套AI在人力资源全领域的应用方案。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 爱好特长 ====== -->
+    <section id="hobbies" class="section hobbies-section container">
+      <span class="section-tag">Lifestyle</span>
+      <h2>爱好特长</h2>
+      <div class="hobbies-content">
+        <div class="hobby-category">
+          <h3>户外运动</h3>
+          <div class="hobby-tags">
+            <span>骑行</span><span>钓鱼</span><span>跑步</span><span>花式跳绳</span><span>足球</span><span>轮滑</span>
+          </div>
+        </div>
+        <div class="hobby-category">
+          <h3>摄影 & 新媒体</h3>
+          <p>喜欢摄影并发布摄影作品，运营抖音等新媒体平台账号。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 求职意向 ====== -->
+    <section id="job" class="section job-section container">
+      <span class="section-tag">Career Goal</span>
+      <h2>求职意向</h2>
+      <div class="job-grid">
+        <div class="job-card">
+          <span class="job-icon">💼</span>
+          <h3>HRBP 实习生</h3>
+        </div>
+        <div class="job-card">
+          <span class="job-icon">🤖</span>
+          <h3>AI 产品经理 实习生</h3>
+        </div>
+        <div class="job-card">
+          <span class="job-icon">💻</span>
+          <h3>Vibecoding 实习生</h3>
+        </div>
+        <div class="job-card">
+          <span class="job-icon">✨</span>
+          <h3>Prompt 优化工程师</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 联系方式 ====== -->
+    <section id="contact" class="section contact-section container">
+      <span class="section-tag">联系方式</span>
+      <h2>联系我</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>电话</h3>
+          <p>13013202450</p>
+        </div>
+        <div class="contact-card">
+          <h3>邮箱</h3>
+          <p><a href="mailto:180221645@qq.com">180221645@qq.com</a></p>
+          <button id="copyEmail" class="btn btn-secondary small">复制邮箱</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 胡梦翔 | HR × AI 求职主页</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

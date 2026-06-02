@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>胡梦翔 | 个人作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">胡梦翔</a>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="#about">个人信息</a>
+        <a href="#work">工作经历</a>
+        <a href="#education">教育背景</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="portfolio-container">
+      <!-- 轮盘导航 -->
+      <div class="wheel-nav">
+        <div class="wheel" id="wheelNav">
+          <div class="wheel-slice" data-section="about" style="--index: 0;">
+            <div class="slice-label">个人信息</div>
+          </div>
+          <div class="wheel-slice" data-section="work" style="--index: 1;">
+            <div class="slice-label">工作经历</div>
+          </div>
+          <div class="wheel-slice" data-section="education" style="--index: 2;">
+            <div class="slice-label">教育背景</div>
+          </div>
+          <div class="wheel-slice" data-section="society" style="--index: 3;">
+            <div class="slice-label">社团工作</div>
+          </div>
+          <div class="wheel-slice" data-section="awards" style="--index: 4;">
+            <div class="slice-label">获奖情况</div>
+          </div>
+          <div class="wheel-slice" data-section="skills" style="--index: 5;">
+            <div class="slice-label">专业技能</div>
+          </div>
+          <div class="wheel-center"></div>
+        </div>
+      </div>
+
+      <!-- 内容区域 -->
+      <div class="content-area">
+        <!-- 个人信息 -->
+        <section id="about" class="content-section active">
+          <h2>个人信息</h2>
+          <div class="info-grid">
+            <div class="info-item">
+              <span class="label">年龄</span>
+              <span class="value">20岁</span>
+            </div>
+            <div class="info-item">
+              <span class="label">民族</span>
+              <span class="value">汉族</span>
+            </div>
+            <div class="info-item">
+              <span class="label">籍贯</span>
+              <span class="value">河北省邯郸市</span>
+            </div>
+            <div class="info-item">
+              <span class="label">政治面貌</span>
+              <span class="value">共青团员</span>
+            </div>
+            <div class="info-item">
+              <span class="label">普通话水平</span>
+              <span class="value">二级甲等</span>
+            </div>
+            <div class="info-item">
+              <span class="label">英语水平</span>
+              <span class="value">英语四级</span>
+            </div>
+            <div class="info-item">
+              <span class="label">联系电话</span>
+              <span class="value">13013202450</span>
+            </div>
+            <div class="info-item">
+              <span class="label">联系邮箱</span>
+              <span class="value">180221645@qq.com</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 工作经历 -->
+        <section id="work" class="content-section">
+          <h2>工作经历</h2>
+          <div class="work-list">
+            <div class="work-item">
+              <div class="work-header">
+                <h3>北京创业酵母管理咨询有限公司</h3>
+                <p class="meta">人力资源实习生 (HRBP方向) | 2025.06 — 2025.08</p>
+              </div>
+              <div class="work-tasks">
+                <button class="task-btn" data-task="recruit-funnel">招聘漏斗管理</button>
+                <button class="task-btn" data-task="recruit-resources">招聘资源测算与调整</button>
+                <button class="task-btn" data-task="interview">参与面试并反馈</button>
+                <button class="task-btn" data-task="phone-script">电联话术改进</button>
+              </div>
+              <div class="task-detail" id="task-recruit-funnel" style="display:none;">
+                <p><strong>招聘漏斗管理</strong>：负责业务销售部门社招全流程推进。执行"简历开源-电话初筛-面试安排-后续跟进"闭环，日均查看简历900+，通过精准的人才画像匹配，将初筛推荐通过率维持在80%以上，累计推动70+场面试与8个offer。</p>
+              </div>
+              <div class="task-detail" id="task-recruit-resources" style="display:none;">
+                <p><strong>招聘资源的测算与调整</strong>：实时监测全国8个业务区招聘信息的动态变化，对接17位业务主管与BP的调整招聘全流程信息，监测历史核心指标（如：人员满编率、各轮次通过率），动态调整招聘资源分配与面试官候选人排班。</p>
+              </div>
+              <div class="task-detail" id="task-interview" style="display:none;">
+                <p><strong>参与面试并反馈</strong>：与业务主管、BP共同参与面试，记录候选人面试过程表现，并在面试结束后反馈候选人的业务成绩与人文底色，助力面试结果决策。</p>
+              </div>
+              <div class="task-detail" id="task-phone-script" style="display:none;">
+                <p><strong>电联话术改进</strong>：通过复盘以往的招聘资料包与岗位沟通话术，编撰了统一的综合电话沟通模板，提高了电话初筛的效率与话术专业性，模板至今仍为实习生伙伴使用，实现了实习生培养周期的缩短。</p>
+              </div>
+            </div>
+            <div class="work-item">
+              <div class="work-header">
+                <h3>燕山大学诚信小站</h3>
+                <p class="meta">站员（运营岗） | 2024.09 — 至今</p>
+              </div>
+              <p class="work-description">作为站员，负责校内无人学习用品零售点的日常运营，营收记录以及货物补充，负责站点月流水达3600元+。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 教育背景 -->
+        <section id="education" class="content-section">
+          <h2>教育背景</h2>
+          <div class="education-item">
+            <h3>燕山大学</h3>
+            <p class="major">工商管理学 本科</p>
+            <p class="duration">2023.09 — 至今</p>
+            <div class="courses">
+              <h4>主修课程</h4>
+              <div class="course-tags">
+                <span>人力资源管理</span>
+                <span>薪酬与绩效</span>
+                <span>组织行为学</span>
+                <span>管理学</span>
+                <span>会计学</span>
+                <span>战略管理</span>
+                <span>营销原理</span>
+                <span>生产运作管理</span>
+                <span>Python程序设计Ⅱ</span>
+                <span>运筹学</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 社团工作 -->
+        <section id="society" class="content-section">
+          <h2>社团工作</h2>
+          <div class="society-item">
+            <h3>燕山大学科学技术协会</h3>
+            <p class="role">负责人、部员 | 2023.09 — 2025.06</p>
+            <div class="society-tasks">
+              <button class="task-btn" data-task="society-plan">策划能力</button>
+              <button class="task-btn" data-task="society-work">工作能力</button>
+            </div>
+            <div class="task-detail" id="task-society-plan" style="display:none;">
+              <p><strong>策划能力</strong>：作为主办方，与其他部门合作，策划并成功组织举办了科普大冲关、燕大科普进校园等校园科普活动，参与人数1000+。</p>
+            </div>
+            <div class="task-detail" id="task-society-work" style="display:none;">
+              <p><strong>工作能力</strong>：协办中国大学生挑战杯、大学生创业创新大赛的校内比赛进行工作，确保比赛顺利进行，获得参赛选手与评委的一致认可。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 获奖情况 -->
+        <section id="awards" class="content-section">
+          <h2>获奖情况</h2>
+          <ul class="awards-list">
+            <li>
+              <span class="award-year">2025</span>
+              <span class="award-name">东方财富杯金融挑战赛国家级三等奖</span>
+            </li>
+            <li>
+              <span class="award-year">2024</span>
+              <span class="award-name">第十八届 iCAN 大学生创业创新大赛 优秀校级立项</span>
+            </li>
+            <li>
+              <span class="award-year">2024-2025</span>
+              <span class="award-name">秦皇岛马拉松优秀志愿者</span>
+            </li>
+            <li>
+              <span class="award-year">2024-2025</span>
+              <span class="award-name">合唱比赛校级一等奖</span>
+            </li>
+            <li>
+              <span class="award-year">2024-2025</span>
+              <span class="award-name">共青团团日活动校级二等奖、一二九长跑活动第七名、花样跳绳比赛男子组第二/三名</span>
+            </li>
+            <li>
+              <span class="award-year">2023-2025</span>
+              <span class="award-name">燕山大学校科学技术协会优秀部员、优秀下一级负责人</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 专业技能 -->
+        <section id="skills" class="content-section">
+          <h2>专业技能</h2>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h3>HR 专业工具</h3>
+              <div class="skill-list">
+                <span>BOSS直聘</span>
+                <span>智联招聘</span>
+                <span>58job</span>
+                <span>前程无忧</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>数据分析 & 建模</h3>
+              <div class="skill-list">
+                <span>SPSS 数据分析</span>
+                <span>Blender 3D建模</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>编程 & 创意</h3>
+              <div class="skill-list">
+                <span>Python 编程基础</span>
+                <span>Pr 视频剪辑</span>
+                <span>剪映 视频剪辑</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 胡梦翔 | HR × AI 求职主页</p>
+    </div>
+  </footer>
+
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
